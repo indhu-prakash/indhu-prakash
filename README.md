@@ -17,7 +17,7 @@
 
 ## 🧑‍💻 About me
 
-- 🏢 Software engineer at **Zuci Systems**, India
+- 🏢 Senior Software engineer at **Zuci Systems**, India
 - 🌐 I work across the stack: APIs, databases, cloud and UI
 - 🤖 I build AI features with LLM APIs and work alongside AI coding agents (Claude, Cursor) every day
 - 🌱 I like solving real-world problems and picking up new technologies
